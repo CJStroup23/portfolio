@@ -1,5 +1,3 @@
-portfolio
-
 # Colton Stroup
 ### Digital Forensics | Cybersecurity | Information Technology | Data Analytics
 
