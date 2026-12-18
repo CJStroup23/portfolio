@@ -1,4 +1,3 @@
-# portfolio
 portfolio
 
 # Colton Stroup
