@@ -23,6 +23,8 @@ I'm interested in digital forensics, cybersecurity, information technology, and 
 - SQL
 - Pandas
 - SQLite
+- Java
+- C++
 - Matplotlib
 
 **Cybersecurity and Digital Forensics**
