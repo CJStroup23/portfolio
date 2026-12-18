@@ -1,1 +1,224 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Product Data Analyzer | Colton Stroup</title>
+<style>
+* { box-sizing: border-box; }
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f3f5f9;
+    color: #263445;
+    line-height: 1.7;
+}
+
+header {
+    background: #172b45;
+    color: white;
+    padding: 45px 20px;
+    text-align: center;
+}
+
+header h1 { font-size: 36px; }
+
+header p { color: #d6e2f0; }
+
+main {
+    max-width: 1050px;
+    margin: auto;
+    padding: 30px 20px;
+}
+
+section {
+    background: white;
+    padding: 28px;
+    margin-bottom: 25px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,.05);
+}
+
+h2 { color: #172b45; }
+
+h3 { color: #245da8; }
+
+.tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 9px;
+}
+
+.tags span {
+    background: #e8eef6;
+    color: #24446b;
+    padding: 7px 12px;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+img {
+    width: 100%;
+    border-radius: 8px;
+    margin: 15px 0;
+}
+
+.button {
+    display: inline-block;
+    background: #245da8;
+    color: white;
+    padding: 12px 19px;
+    margin: 7px 7px 7px 0;
+    border-radius: 5px;
+    text-decoration: none;
+}
+
+.button:hover { background: #172b45; }
+
+.secondary {
+    background: #52677e;
+}
+
+footer {
+    background: #172b45;
+    color: white;
+    text-align: center;
+    padding: 22px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Product Data Analyzer</h1>
+    <p>Python | Data Analysis | SQL | Data Visualization</p>
+    <p>Developed by Colton Stroup</p>
+</header>
+
+<main>
+
+<section>
+    <h2>Project Overview</h2>
+    <p>
+    Product Data Analyzer is a Python-based application developed
+    to clean, validate, analyze, and compare product datasets.
+    The application processes existing product records and
+    incoming supplier information to identify data quality
+    issues and potential product matches.
+    </p>
+    <p>
+    The project combines Python programming, database management,
+    SQL queries, fuzzy matching, automated reporting, and
+    data visualization.
+    </p>
+</section>
+
+<section>
+    <h2>Technologies Used</h2>
+    <div class="tags">
+        <span>Python</span>
+        <span>Pandas</span>
+        <span>SQL</span>
+        <span>SQLite</span>
+        <span>Matplotlib</span>
+        <span>RapidFuzz</span>
+    </div>
+</section>
+
+<section>
+    <h2>Key Features</h2>
+
+    <h3>Data Cleaning and Validation</h3>
+    <ul>
+        <li>Standardizes manufacturer names and product information.</li>
+        <li>Identifies missing values and duplicate records.</li>
+        <li>Detects invalid product pricing.</li>
+        <li>Exports cleaned product data.</li>
+    </ul>
+
+    <h3>Database Management and SQL</h3>
+    <ul>
+        <li>Stores cleaned product records in a SQLite database.</li>
+        <li>Uses SQL queries to retrieve and analyze product information.</li>
+        <li>Calculates average prices and product counts by manufacturer.</li>
+    </ul>
+
+    <h3>Product Matching</h3>
+    <ul>
+        <li>Uses manufacturer and normalized model numbers for exact matching.</li>
+        <li>Applies fuzzy matching to identify potential model-number matches.</li>
+        <li>Flags possible matches for manual review.</li>
+        <li>Exports matched and unmatched product records.</li>
+    </ul>
+
+    <h3>Automated Reporting and Visualization</h3>
+    <ul>
+        <li>Generates automated product matching reports.</li>
+        <li>Creates charts comparing manufacturers and average prices.</li>
+        <li>Displays product matching results and data quality metrics.</li>
+        <li>Provides business insights and recommended actions.</li>
+    </ul>
+</section>
+
+<section>
+    <h2>Dashboard Preview</h2>
+    <p>
+    The dashboard summarizes product information, manufacturer
+    comparisons, data quality issues, matching results, and
+    products requiring additional review.
+    </p>
+
+    <img
+    src="https://raw.githubusercontent.com/CJStroup23/product-data-analyzer/main/product_data_analyzer_dashboard.png"
+    alt="Product Data Analyzer Dashboard">
+</section>
+
+<section>
+    <h2>Sample Results</h2>
+    <p>
+    Testing with the included sample datasets produced the
+    following results:
+    </p>
+
+    <ul>
+        <li>13 incoming supplier records analyzed.</li>
+        <li>6 exact product matches identified.</li>
+        <li>7 products flagged for additional review.</li>
+        <li>Fuzzy matching identified potential matches
+        for further examination.</li>
+    </ul>
+
+    <p>
+    The included datasets are sample records created for
+    demonstration and testing purposes.
+    </p>
+</section>
+
+<section>
+    <h2>Project Repository</h2>
+    <p>
+    Explore the complete source code, sample datasets,
+    documentation, and instructions for running the project.
+    </p>
+
+    <a class="button"
+    href="https://github.com/CJStroup23/product-data-analyzer">
+    View Source Code on GitHub</a>
+
+    <a class="button secondary"
+    href="index.html">
+    Return to Portfolio</a>
+</section>
+
+</main>
+
+<footer>
+    <p>Colton Stroup | Professional Technology Portfolio</p>
+</footer>
+
+</body>
+</html>
+
